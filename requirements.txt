@@ -1,4 +1,3 @@
-
-pupil-apriltags
 picamera2
 opencv-python
+dt-apriltags
